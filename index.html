@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mansi fitness</title>
+</head>
+    <link rel="stylesheet" href="css/style.css">
+<style>
+    
+       body{
+        font-weight: bolder;
+        font-style: bold;
+        color: white;
+        margin: 0px;
+        padding: 0px;
+        background: url('gym image.jpg');
+
+       }
+       .left{
+          border: 2px solid red;
+          display: inline-block;
+          position: absolute;
+          left: 34px;
+          top: 20px;
+
+       }
+       .mid{
+          display: block;
+          width: 33%;
+          margin: 32px auto;
+          /* border: 2px solid red; */
+          
+
+       }
+       .right{
+          position: absolute;
+          right: 34px;
+          top: 0px;
+          display: inline-block;
+          /* border: 2px solid yellow; */
+       }
+       .navbar{
+           display: inline-block;
+       }
+       .navbar li{
+           display: inline-block;
+           font-size: 55px;
+       }
+       .navbar li a{
+           color: white;
+           text-decoration: none;
+           padding: 48px 63px;
+    
+       }
+       .navbar li a:hover, .navbar li a.active{
+           text-decoration: underline;
+           color: gray;
+       }
+       .btn{
+        
+           margin: 0px 9px;
+           background-color: black;
+           color: white;
+           padding: 37px 336px;
+           border: 2px solid grey;
+           border-radius: 34px;
+           font-size: 43px;
+           cursor: pointer;
+           
+       }
+       .btn:hover{
+           background-color: gray;
+       }
+       .container{
+        border: 2px solid white;
+        margin: 120px 90px;
+        padding: 250px;
+        width: 33%;
+        border-radius:40px ;
+        font-size: 55px;
+        
+       }
+       .form-group input{
+        text-align: center;
+        margin: 55px 40px;
+        display: block;
+        width: 744px;
+        padding: 6px;
+        border: 3px solid black;
+        font-size: 65px;
+        border-radius: 8px;
+        font-style: italic;
+        font-weight: lighter;
+        text-align: center;
+       }
+       
+    
+    </style>
+<body>
+    <header class="header">
+        <!-- Left box for logo -->
+        <!-- <div class="left"> -->
+<!-- I am left            -->
+        </div>
+        <!-- Mid box for navigation -->
+        <div class="mid">
+           <ul class="navbar">
+            <li><a href="#" class="active">Home</a></li>
+            <li><a href="#">About us</a></li>
+            <li><a href="#">Fitness Calculator</a></li>
+            <li><a href="#">Contact us</a></li>
+           </ul>
+        </div>
+        <!-- Right box for buttons -->
+            <div class="right">
+                <button class="btn">Call Us Now</button>
+                <button class="btn">Email Us</button>
+        </div>
+    </header>
+    <div class="container">
+          <h1>Join the best gym of your area now</h1>
+          <form action="">
+               <div class="form-group">
+                  <input type="text" name="" placeholder="Enter your name">
+               </div>
+               <div class="form-group">
+                   <input type="text" name="" placeholder="Enter your age">
+               </div>
+               <div class="form-group">
+                   <input type="text" name="" placeholder="Enter your gender">
+               </div>
+               <div class="form-group">
+                    <input type="text" name="" placeholder="Enter your locality">
+               </div>
+               <button class="btn">Submit</button>
+          </form>
+    </div>
+</body>
+</html>
